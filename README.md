@@ -2,7 +2,7 @@
 [![lang ru](https://img.shields.io/badge/lang-ru-blue)](https://github.com/EmilioAugust/EmilioAugust/blob/main/README.ru.md)
 [![lang en](https://img.shields.io/badge/lang-en-red)](https://github.com/EmilioAugust)
 
-Passionate about building scalable systems, clean APIs, and automating the boring stuff.
+Passionate about building scalable systems, and automating the boring stuff.
 I enjoy designing robust architectures and turning complex problems into elegant solutions.
 
 ## 📁 What You'll Find Here?
